@@ -332,18 +332,18 @@ Base de configuración: cuatro guías del caso PRJ-ATLAS y tres recursos de entr
 
 [Repositorio POWR_AUTO_COP_STDIO (verificar versión de guías publicada)](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO)
 
-[[1] Microsoft Learn | Crear y administrar entornos Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/create-environment)
+[[1] Microsoft Learn \| Crear y administrar entornos Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/create-environment)
 
-[[2] Microsoft Learn | Agregar flujos de nube existentes a soluciones](https://learn.microsoft.com/en-us/power-automate/create-flow-solution)
+[[2] Microsoft Learn \| Agregar flujos de nube existentes a soluciones](https://learn.microsoft.com/en-us/power-automate/create-flow-solution)
 
-[[3] Microsoft Learn | Agent Flows, conversión y capacidad de Copilot Studio](https://learn.microsoft.com/es-es/microsoft-copilot-studio/flows-overview)
+[[3] Microsoft Learn \| Agent Flows, conversión y capacidad de Copilot Studio](https://learn.microsoft.com/es-es/microsoft-copilot-studio/flows-overview)
 
-[[4] Microsoft Learn | Aprovisionamiento de Approvals y Dataverse](https://learn.microsoft.com/en-us/power-automate/get-started-approvals)
+[[4] Microsoft Learn \| Aprovisionamiento de Approvals y Dataverse](https://learn.microsoft.com/en-us/power-automate/get-started-approvals)
 
-[[5] Microsoft Learn | Conector Excel Online (Business)](https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/)
+[[5] Microsoft Learn \| Conector Excel Online (Business)](https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/)
 
-[[6] Microsoft Learn | SharePoint como fuente de conocimiento del agente](https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-add-sharepoint)
+[[6] Microsoft Learn \| SharePoint como fuente de conocimiento del agente](https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-add-sharepoint)
 
-[[7] Microsoft Learn | Conector OneDrive for Business](https://learn.microsoft.com/en-us/connectors/onedriveforbusiness/)
+[[7] Microsoft Learn \| Conector OneDrive for Business](https://learn.microsoft.com/en-us/connectors/onedriveforbusiness/)
 
-[[8] Microsoft Learn | Modificar un flujo para llamarlo desde un agente](https://learn.microsoft.com/en-us/microsoft-copilot-studio/flow-modify-use-with-agent)
+[[8] Microsoft Learn \| Modificar un flujo para llamarlo desde un agente](https://learn.microsoft.com/en-us/microsoft-copilot-studio/flow-modify-use-with-agent)
