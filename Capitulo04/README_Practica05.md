@@ -207,7 +207,7 @@ Al finalizar este laboratorio, serás capaz de:
    | Campo | Valor / Configuración |
    | :--- | :--- |
    | **To / Para** | Expresión `items('Notificar_responsables')?['Responsable']?['Email']` |
-   | **Subject / Asunto** | `ATLAS \| Control pendiente para CHG-ATLAS-024: ` + expresión `items('Notificar_responsables')?['CodigoControl']` |
+   | **Subject / Asunto** | <code>ATLAS &#124; Control pendiente para CHG-ATLAS-024: </code> + expresión `items('Notificar_responsables')?['CodigoControl']` |
    | **Body / Cuerpo** | `El control ` + expresión `items('Notificar_responsables')?['Title']` + ` impide que el despliegue pase a revisión humana. Estado actual: ` + expresión `items('Notificar_responsables')?['EstadoCumplimiento']?['Value']` + `. Registra la evidencia y actualiza el estado en la lista ControlesDespliegue.` |
 
 5. Después del ciclo (fuera de **Apply to each**, todavía en la rama **If no**), agregar **SharePoint > Create item** en `EvaluacionesDespliegue`:

@@ -273,7 +273,7 @@ Al finalizar este laboratorio, serás capaz de:
    | Campo | Valor / Configuración |
    | :--- | :--- |
    | **Approval type** | `Approve/Reject - First to respond` |
-   | **Title** | `Revisión documental \| CHG-ATLAS-024 \|` seguido del contenido dinámico `nombreDocumento` |
+   | **Title** | <code>Revisión documental &#124; CHG-ATLAS-024 &#124;</code> seguido del contenido dinámico `nombreDocumento` |
    | **Assigned to** | Correo electrónico real del revisor |
    | **Details** | `Revisar los 11 apartados del procedimiento, el respaldo de la versión 2.3.9, las condiciones de suspensión, las acciones de reversa y los vacíos documentales. Aprobar o rechazar únicamente el documento. Esta aprobación NO autoriza ejecutar un despliegue.` |
    | **Item link** | Contenido dinámico `vinculoDocumento` del desencadenador |
@@ -298,7 +298,7 @@ Al finalizar este laboratorio, serás capaz de:
    | Campo | Configuración |
    | :--- | :--- |
    | **To / Para** | Correo del buzón de prueba |
-   | **Subject / Asunto** | `ATLAS \| Procedimiento aprobado documentalmente \| CHG-ATLAS-024` |
+   | **Subject / Asunto** | <code>ATLAS &#124; Procedimiento aprobado documentalmente &#124; CHG-ATLAS-024</code> |
    | **Body / Cuerpo** | `El revisor aprobó el procedimiento documental. Esta decisión NO autoriza ejecutar PIPE-ATLAS-REL.` |
 
    Incorporar en el cuerpo del mensaje los siguientes elementos mediante **Contenido dinámico**:
@@ -313,7 +313,7 @@ Al finalizar este laboratorio, serás capaz de:
    | Campo | Configuración |
    | :--- | :--- |
    | **To / Para** | Correo del buzón de prueba |
-   | **Subject / Asunto** | `ATLAS \| Procedimiento requiere cambios \| CHG-ATLAS-024` |
+   | **Subject / Asunto** | <code>ATLAS &#124; Procedimiento requiere cambios &#124; CHG-ATLAS-024</code> |
    | **Body / Cuerpo** | `El procedimiento fue rechazado durante la revisión documental. Consultar la decisión y los comentarios del revisor en Approvals antes de generar una nueva versión.` |
 
    Agregar también los contenidos dinámicos `nombreDocumento` y `vinculoDocumento` recibidos desde el desencadenador.
