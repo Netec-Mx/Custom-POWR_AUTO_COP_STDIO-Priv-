@@ -40,7 +40,12 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 - **Descripción:** Utilizarás Copilot Studio para generar un procedimiento de despliegue, almacenarlo en SharePoint e integrar un flujo de Power Automate como herramienta del agente para solicitar su aprobación documental mediante Approvals y notificar el resultado por Outlook.
 - **Duración estimada:** 75 min.
 
-**Duración total de los laboratorios: 250 minutos (4 horas y 10 minutos).**
+#### [Práctica 5. Construir un flujo en Power Automate que verifique el cumplimiento de las condiciones necesarias para realizar un despliegue, utilizando una lista de SharePoint con los controles técnicos, responsables, evidencias y estados de cumplimiento.](Capitulo04/README_Practica05.md)
+
+- **Descripción:** Construirás un flujo que evalúa los controles de despliegue registrados en SharePoint, identifica los pendientes, determina si el cambio está preparado para pasar a revisión humana, notifica a los responsables de cada incumplimiento y registra el resultado de la evaluación.
+- **Duración estimada:** 45 min.
+
+**Duración total de los laboratorios: 295 minutos (4 horas y 55 minutos).**
 
 ---
 
