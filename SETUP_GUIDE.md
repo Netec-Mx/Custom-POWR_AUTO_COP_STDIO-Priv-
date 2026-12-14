@@ -6,9 +6,8 @@
 
 **Automatización con Power Automate y Copilot Studio para gestión de proyectos**
 
-**[POWR_AUTO_COP_STDIO]**
+**[Custom POWR_AUTO_COP_STDIO (Priv)]**
 
-[https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO)
 
 ## Objetivo
 
